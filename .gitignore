@@ -1,0 +1,26 @@
+# TalentBridge
+
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.idea/
+.vscode/
+
+# iOS
+ios/build/
+ios/*.xcworkspace/xcuserdata/
+ios/DerivedData/
+
+# Backend
+backend/talentbridge-api/vendor/
+backend/talentbridge-api/node_modules/
+backend/talentbridge-api/.env
+backend/talentbridge-api/database/database.sqlite
+backend/talentbridge-api/storage/*.key
+backend/talentbridge-api/public/storage
+backend/talentbridge-api/.phpunit.cache
+
+# Test artifacts
+ios/TestResults.xcresult/
+*.log
